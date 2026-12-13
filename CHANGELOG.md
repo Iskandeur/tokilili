@@ -1,0 +1,17 @@
+# Changelog
+
+## 2026-12-13
+
+Fixes after the first feedback on r/tokipona. Thank you to everyone who took the time to test.
+
+- Pronunciation: the synthetic voice is gone. Words are now the recordings by jan Lakuse (CC BY 4.0). Two words have no recording yet (ku, kokosila) and still use the browser voice.
+- "toki pona" is written in lowercase everywhere in the English text.
+- The explanation of `e` was rewritten: who, then `li`, then the action, then `e`, then the thing.
+- The sitelen pona question no longer says a word is "hiding in a drawing". It now asks which word is written with the sign.
+- Sentence building accepts other correct answers, for example `nanpa ni li seme?` or `mama li pali`.
+- `tu` is glossed as "two" only, since `kipisi` is taught for cutting.
+- Colors: `kule` also means "colorful", and the lesson shows how to be exact with `laso kasi` and `laso sewi`.
+- The lesson on `lon`, `tawa` and `tan` now warns about `kama e`.
+- Spanish: `j` is explained as the "i" of "cielo" and `w` as the "hu" of "huevo".
+
+Not changed yet: `pi` phrases after prepositions, more preverbs, and sentences recorded as a whole.
