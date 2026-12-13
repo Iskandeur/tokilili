@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14
+
+- Diploma: it was marked complete as soon as the last monster was beaten, even if the others were not (possible with "open all lessons"). It now asks for all six monsters. Saved progress is unchanged.
+
 ## 2026-12-13
 
 Fixes after the first feedback on r/tokipona. Thank you to everyone who took the time to test.
