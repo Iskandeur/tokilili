@@ -9,6 +9,7 @@ More fixes from the r/tokipona thread.
 - `mani` is glossed as "money, riches, cattle", `utala` gains "challenge".
 - `oko` stays, with a note that many people just say `lukin`.
 - The "Rare words" lesson now tells where the words come from: pu in 2014, ku in 2021, and that using the newer words or not is up to each speaker. Words from ku carry a 📗 on their card.
+- kijetesantakalu has its own story in the animals lesson (the 2009 April Fools' joke that stayed) and a special card with its seven syllables.
 - The `la` lesson has two examples that are not about time: `sina wile la o kama.` and `mi la ni li pona.`
 
 ## 2026-12-14
