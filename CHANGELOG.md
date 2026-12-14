@@ -2,6 +2,16 @@
 
 ## 2026-12-14
 
+More fixes from the r/tokipona thread.
+
+- `ku` and `kokosila` now use jan Lakuse's recordings too (from lipu Linku, CC BY-SA 4.0). No synthetic voice is left for single words.
+- The example `jan Kije o!` became `jan pona o!`: the name had no sitelen pona and no sound, and names are not taught yet.
+- `mani` is glossed as "money, riches, cattle", `utala` gains "challenge".
+- `oko` stays, with a note that many people just say `lukin`.
+- The `la` lesson has two examples that are not about time: `sina wile la o kama.` and `mi la ni li pona.`
+
+## 2026-12-14
+
 - Diploma: it was marked complete as soon as the last monster was beaten, even if the others were not (possible with "open all lessons"). It now asks for all six monsters. Saved progress is unchanged.
 
 ## 2026-12-13
