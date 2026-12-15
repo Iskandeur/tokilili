@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-15
+
+- New: a word-by-word translator on the Words page, asked for by a young player. toki pona → your language gives the meaning of each word and lets you put the sentence together. Your language → toki pona finds the closest words and example sentences. It does not translate whole sentences on purpose.
+
 ## 2026-12-14
 
 More fixes from the r/tokipona thread.
