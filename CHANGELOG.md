@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-29
+
+- A new visitor lands on the first word and is asked about it one tap later. No name, code or map first. Lesson 1 explanations come after that first question.
+- The account is offered after lesson 1 and can be skipped; progress made without one is kept and saved into it. The big button goes to lesson 2.
+- A device that already had an account is offered to sign back in before creating another one (the secret code is still required).
+- Email addresses are refused in the first-name field.
+- Harder bosses: more hits needed, rising from boss 1 to boss 6, and more answers to produce (build a sentence, type the word). Three hearts, retry at once, a beaten boss stays beaten.
+- New language: Russian, chosen automatically for Russian browsers.
+- Anonymous counters for started and finished lessons, and the step where a lesson is left. No answers are recorded.
+
 ## 2026-12-15
 
 - New: a word-by-word translator on the Words page, asked for by a young player. toki pona → your language gives the meaning of each word and lets you put the sentence together. Your language → toki pona finds the closest words and example sentences. It does not translate whole sentences on purpose.
